@@ -1,0 +1,30 @@
+# Blueprint de Render para la API del Mundo del Queso.
+# Uso: Render Dashboard > New > Blueprint > conecta el repositorio.
+# Render pedirá los valores marcados con sync: false.
+services:
+  - type: web
+    name: mundo-del-queso-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLIENT_URL
+        sync: false
+      - key: CLIENT_URLS
+        sync: false
+      - key: ADMIN_EMAIL
+        value: admin@mundodelqueso.com
+      - key: ADMIN_PASSWORD
+        sync: false
