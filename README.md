@@ -61,8 +61,8 @@ npm run seed
 npm run dev
 ```
 
-- Frontend: http://localhost:5173
-- API: http://localhost:4000/api
+- Frontend: [http://localhost:5173](https://mundo-del-queso-web.vercel.app/)
+- API: [http://localhost:4000/api](https://mundo-del-queso-api.onrender.com/api/health)
 - Health check: http://localhost:4000/api/health
 
 ### Credenciales del seed
@@ -110,7 +110,7 @@ En desarrollo, si `VITE_API_URL` no está definida, Vite usa el proxy `/api` hac
 git init -b main
 git add .
 git commit -m "Plataforma El Mundo del Queso"
-git remote add origin https://github.com/TU-USUARIO/TU-REPO.git
+git remote add origin https://github.com/Quesadillammm/mundo-del-queso.git
 git push -u origin main
 ```
 
